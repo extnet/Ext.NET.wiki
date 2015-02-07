@@ -1,1 +1,1 @@
-Step and issues about migrating ext.net 2 to ext.net 3
+Step and issues for upgrading Ext.NET 2 to Ext.NET 3.
