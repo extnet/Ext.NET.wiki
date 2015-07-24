@@ -1,1 +1,0 @@
-Step and issues for upgrading Ext.NET 2 to Ext.NET 3.
