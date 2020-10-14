@@ -30,7 +30,7 @@ If your project already has an **appsettings.json** file, the final content migh
     }
   },
   "AllowedHosts": "*",
-  "Ext.NET": {
+  "ExtNET": {
     "License": "your-license-key-here"
   }
 }
