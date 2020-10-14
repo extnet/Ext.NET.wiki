@@ -4,7 +4,7 @@ An Ext.NET license key can be purchased online at https://ext.net/pricing.
 
 A license key is required to run your Ext.NET app on any location other than your local development machine.
 
-Once a license key has been purchased, you will be sent an email with a key included. To add the license key to your project, two easy steps are required:
+Once a license key has been purchased, you will be sent an email with a key included. To add the license key to your Ext.NET Classic project, two easy steps are required:
 
 ## Step 1
 
