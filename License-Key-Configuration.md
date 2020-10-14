@@ -48,6 +48,8 @@ Within your projects **.csproj** file, add the following section inside the `<Pr
 </ItemGroup>
 ```
 
-Your project should now run on any server.
+The above section instructs the build process to copy the **appsettings.json** to your `/bin` folder during compilation. Your **appsettings.json** file should be deployed along side your projects compiled **.dll** files. 
+
+Your Ext.NET project should now run on any server.
 
 **NOTE:** Please protect your license key. Do not commit to a public source code repository or share anywhere outside of your organization. It is your responsibility to project your license key. 
