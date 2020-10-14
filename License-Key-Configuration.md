@@ -13,7 +13,7 @@ In your project root, at the same level as the **.csproj** file, do you have an 
 ```json
 {
   "ExtNET": {
-    "License": "your-license-key-here"
+    "LicenseKey": "your-license-key-here"
   }
 }
 ```
@@ -31,7 +31,7 @@ If your project already has an **appsettings.json** file, the final content migh
   },
   "AllowedHosts": "*",
   "ExtNET": {
-    "License": "your-license-key-here"
+    "LicenseKey": "your-license-key-here"
   }
 }
 ```
