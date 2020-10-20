@@ -8,7 +8,7 @@ There are several options for quickly creating new Ext.NET Classic projects by u
 2. Install the VSIX Extension for Visual Studio ([details](#install-vsix-visual-studio-extension)), or
 3. Add the NuGet packages to your project ([details](#add-using-nuget))
 
-We'll run through each of these setup techniques, although which to choose will depend on your requirements. We use the `dotnet` command-line templates and Visual Studio Templates almost exclusively, so it would be our recommendation to start with either of the first two options detailed below.
+We'll run through each of these setup techniques, although which to choose will depend on your requirements and personal preference. We use the `dotnet` command-line templates and Visual Studio Templates almost exclusively, so it would be our recommendation to start with either of the first two options detailed below.
 
 ## Install `dotnet` command-line templates
 
