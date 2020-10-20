@@ -1,6 +1,8 @@
 # NuGet Installation
 
-The latest [Ext.NET Classic](https://ext.net/) release can be installed from [NuGet](https://www.nuget.org/packages/ext.net.classic) or other options directly from the Ext.NET [website](https://ext.net/download/).
+[Ext.NET Classic](https://ext.net/) can be installed into your project using [NuGet](https://www.nuget.org/packages/ext.net.classic), although as outlined below, some manual configuration of your projects **Startup.cs** and **_ViewImports.cshtml** files are required. 
+
+In general, the easiest way to get started is by installing the [Ext.NET Templates](https://ext.net/new-ext-net-7-0-for-asp-net-core/#setup) or [VSIX installer](https://ext.net/download) for Visual Studio (Windows only). All installation options are available on the Ext.NET [website](https://ext.net/download/).
 
 ### NuGet
 
@@ -22,10 +24,10 @@ dotnet add package Ext.NET.Classic
 
 Within your ASP.NET Core web project, a few configuration options must be included. 
 
-After installing the **Ext.NET.Classic** package using NuGet or the `dotnet` CLI, please add the following individual `Ext.Net` related configurations within your projects `Startup.cs` file:
+After installing the **Ext.NET.Classic** package using NuGet or the `dotnet` CLI, please add the following individual `Ext.Net` related configurations within your projects **Startup.cs** file:
 
 ```csharp
-// 1. Include the following using statements:
+// 1. Add the following using statements:
 using Ext.Net;
 using Ext.Net.Core;
 using Westwind.AspNetCore.LiveReload;
@@ -34,6 +36,13 @@ namespace Your_Namespace_Here
 {
     public class Startup
     {
+        public Startup(IConfiguration configuration)
+        {
+            Configuration = configuration;
+        }
+
+        public IConfiguration Configuration { get; }
+
         public void ConfigureServices(IServiceCollection services)
         {
             // Optional to include LiveReload service
@@ -92,7 +101,7 @@ namespace Your_Namespace_Here
 }
 ```
 
-Your projects `_ViewImports.cshtml` file requires the addition of a few items as well. 
+Your projects **_ViewImports.cshtml** file requires the addition of a few items as well. 
 
 ```cshtml
 @using Ext.Net
