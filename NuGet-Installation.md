@@ -1,4 +1,4 @@
-# NuGet Installation
+# Ext.NET Classic NuGet Installation
 
 [Ext.NET Classic](https://ext.net/) can be installed into your project using [NuGet](https://www.nuget.org/packages/ext.net.classic), although as outlined below, some manual configuration of your projects **Startup.cs** and **_ViewImports.cshtml** files are required. 
 
