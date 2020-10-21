@@ -1,8 +1,22 @@
 # Ext.NET Classic Installation
 
-There are several options for quickly creating new Ext.NET Classic projects by using Templates, the Visual Studio Extension, or adding Ext.NET to your project using NuGet packages.
+### Quick start
 
-#### Installation options
+If you already have the [.NET Core 3.1 SDK](https://dotnet.microsoft.com/download/dotnet-core) installed, run the following sequence of command line steps:
+
+```
+dotnet new -i Ext.NET.Templates  # Install dotnet templates
+mkdir ExtDemo1                   # Make a new folder
+cd ExtDemo1                      # Move into that new folder
+dotnet new extnet                # Create a new Ext.NET app
+dotnet watch run                 # Start the new web app
+```
+
+Within seconds, your new app should be available at [http://localhost:5000/](http://localhost:5000/).
+
+## Installation options
+
+There are several options for quickly creating new Ext.NET Classic projects by using Templates, the Visual Studio Extension, or adding Ext.NET to your project using NuGet packages.
 
 1. Install the `dotnet` templates ([details](#install-dotnet-command-line-templates)), or
 2. Install the VSIX Extension for Visual Studio ([details](#install-vsix-visual-studio-extension)), or
@@ -19,7 +33,7 @@ We're making the assumption here that you already have .NET Core installed local
 With .NET Core installed on your local machine, open a **Command-Line** or Mac OS **Terminal** window, run the following command to install the Ext.NET Templates:
 
 ```
-dotnet new --install Ext.Net.Templates
+dotnet new --install Ext.NET.Templates
 ```
 
 Two new project templates will be installed, `extnet` and `extnet-mvc`. 
@@ -57,20 +71,6 @@ To view the new project source code, open the project in Visual Studio, or run t
 code .
 ```
 
-### TLDR
-
-The above steps can be summarized into the following commands:
-
-```
-dotnet new -i Ext.Net.Templates
-mkdir Demo1
-cd Demo1
-dotnet new extnet
-dotnet watch run
-```
-
-Your new app should be available at [http://localhost:5000/](http://localhost:5000/).
-
 For creating another new app, just create a new folder somewhere then run one command:
 
 ```
@@ -84,13 +84,13 @@ Within seconds your new Ext.NET project is created and running on a local webser
 Already have the Ext.NET `dotnet` tools installed? Upgrading to the latest release of Ext.NET is oh so simple, just run the same command:
 
 ```
-dotnet new --install Ext.Net.Templates
+dotnet new --install Ext.NET.Templates
 ```
 
 The templates can be removed by running the following command:
 
 ```
-dotnet new --uninstall Ext.Net.Templates
+dotnet new --uninstall Ext.NET.Templates
 ```
 
 The version number of your installed `dotnet` templates can be retrieved using:
