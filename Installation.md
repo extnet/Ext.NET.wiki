@@ -18,39 +18,31 @@ We're making the assumption here that you already have .NET Core installed local
 
 With .NET Core installed on your local machine, open a **Command-Line** or Mac OS **Terminal** window, run the following command to install the Ext.NET Templates:
 
-```html
-dotnet new --install Ext.NET.Templates
+```
+dotnet new --install Ext.Net.Templates
 ```
 
 Two new project templates will be installed, `extnet` and `extnet-mvc`. 
 
 The `extnet` template will create a basic Razor Pages project with Ext.NET installed. The `extnet-mvc` template creates the same Ext.NET application but with an ASP.NET MVC (Model-View-Controller) project layout. 
 
-```html
+```
 Templates                      Short Name    Language    Tags
 --------------------------------------------------------------------------------
 Ext.NET MVC Web App            extnet-mvc    [C#]        Ext.NET/Web/MVC
 Ext.NET Razor Pages Web App    extnet        [C#]        Ext.NET/Web/Razor Pages
 ```
 
-#### Already have the Ext.NET `dotnet` tools installed?
-
-Upgrading to the latest release of Ext.NET is oh so simple, just run the same command.
-
-```html
-dotnet new --install Ext.NET.Templates
-```
-
 The next step is to create a new folder for your project and move into that folder:
 
-```html
+```
 mkdir Demo1
 cd Demo1
 ```
 
 With those few simple commands, we're now ready to create a new Ext.NET web app from our newly installed templates and open the app in a web browser.
 
-```html
+```
 dotnet new extnet
 dotnet watch run
 ```
@@ -61,7 +53,7 @@ The above `dotnet watch run` command will start a local webserver at [http://loc
 
 To view the new project source code, open the project in Visual Studio, or run the `code .` command to open with Visual Studio Code. 
 
-```html
+```
 code .
 ```
 
@@ -70,30 +62,35 @@ code .
 The above steps can be summarized into the following commands:
 
 ```
-dotnet new -i Ext.NET.Templates
+dotnet new -i Ext.Net.Templates
 mkdir Demo1
 cd Demo1
 dotnet new extnet
-dotnew watch run
+dotnet watch run
 ```
 
 Your new app should be available at [http://localhost:5000/](http://localhost:5000/).
 
-For creating another new app, just create a new folder somewhere then run:
+For creating another new app, just create a new folder somewhere then run one command:
 
 ```
-dotnet new extnet
-dotnew watch run
+dotnet new extnet && dotnew watch run
 ```
 
-Within seconds your new Ext.NET project is created and running on a local web server.
+Within seconds your new Ext.NET project is created and running on a local webserver.
 
 ### Tips
+
+Already have the Ext.NET `dotnet` tools installed? Upgrading to the latest release of Ext.NET is oh so simple, just run the same command:
+
+```
+dotnet new --install Ext.Net.Templates
+```
 
 The templates can be removed by running the following command:
 
 ```
-dotnet new --uninstall Ext.NET.Templates
+dotnet new --uninstall Ext.Net.Templates
 ```
 
 The version number of your installed `dotnet` templates can be retrieved using:
@@ -238,7 +235,7 @@ Once installed, you should now have access to all Ext.NET components, the entire
 
 Try adding a simple `<ext-button>` to a page:
 
-```html
+```cshtml
 <ext-button text="Click Me!" handler="Ext.toast('Hello, world')" />
 ```
 
