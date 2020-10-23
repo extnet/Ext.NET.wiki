@@ -14,6 +14,10 @@ dotnet watch run                 # Start the new web app
 
 Within seconds, your new app should be available at [http://localhost:5000/](http://localhost:5000/).
 
+Here's a quick one minute video tutorial demonstrating the above commands.
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/B3BSg2OJ1Ug/0.jpg)](https://www.youtube.com/watch?v=B3BSg2OJ1Ug)
+
 ## Installation options
 
 There are several options for quickly creating new Ext.NET Classic projects by using Templates, the Visual Studio Extension, or adding Ext.NET to your project using NuGet packages.
